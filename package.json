@@ -1,10 +1,12 @@
 {
-  "name": "platform_EGE",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "happyex-monorepo",
+  "private": true,
+  "version": "2.0.0",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "private": true
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:frontend": "npm --prefix frontend run test",
+    "test:backend": "py -m pytest backend/app/tests"
+  }
 }
+
