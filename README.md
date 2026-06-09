@@ -1,4 +1,4 @@
-# HappyEx 2.0
+# HappyEx 
 
 Полноценная учебная платформа для подготовки к ЕГЭ и ОГЭ на `React + Bulma`, `FastAPI` и `PostgreSQL`.
 
